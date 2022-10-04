@@ -117,7 +117,7 @@ Category: Todo
 ---
 Category: Receipt
 
-| **API Name**   |  **Get Pinned Receipt**        |
+| **API Name**   |  **Get Pinned Receipts**        |
 |------|---|
 | **설명** | 해당 유저의 핀 된 영수증 목록을 돌려줍니다.  <br> `pinned`가 `true`인 항목만 돌려줍니다. |
 | **Method** |   GET    |  
@@ -141,7 +141,7 @@ Category: Receipt
 |------|---|
 | **설명** | 영수증을 수정합니다. |
 | **Method** |   PUT    |  
-| **Path**   | /api/v1/receipt/pinned |
+| **Path**   | /api/v1/receipt/pinned/id |
 | **Params**  |  none |
 | **Request**   | body: Receipt `수정할 항목만 보내도 OK. 예) {pinned : false}` |   
 | **Response**   | Receipt |
