@@ -30,25 +30,27 @@ Category: User
 | **Response**   | accessToken, refreshToken, isFirst(true일 경우 처음 회원가입한 회원) |
 | **Auth**   | required |
 
-| **API Name**   |  **Get Current User**        |
+
+| **API Name**   |  **Get User**        |
 ------|---|
-| **설명** | JWT토큰을 가진 유저의 정보를 받아옵니다. |
-| **Method** |   GET    |  
-| **Path**   |  /api/v1/user/me |
+| **설명** | 현재 유저의 정보를 취득합니다. |
+| **Method** |    GET    |  
+| **Path**   |  /api/v1/user |
 | **Params**  |  none  |
 | **Request**   | none |   
-| **Response**   | nickname |
-| **Auth**   | required |
-
-| **API Name**   |  **Put User Information**        |
-------|---|
-| **설명** | JWT토큰을 가진 유저의 정보를 수정합니다. |
-| **Method** |   GET    |  
-| **Path**   |  /api/v1/user/me |
-| **Params**  |  none  |
-| **Request**   | User |   
 | **Response**   | User |
 | **Auth**   | required |
+
+| **API Name**   |  **Put User**        |
+------|---|
+| **설명** | 유저 정보를 수정합니다. |
+| **Method** |    PUT    |  
+| **Path**   |  /api/v1/user |
+| **Params**  |  none  |
+| **Request**   | User `수정할 항목만 보내도 OK. 예) {nickname : abc} / token_id는 수정 불가`  |   
+| **Response**   | User |
+| **Auth**   | required |
+
 
 
 ## Todo
